@@ -11,7 +11,7 @@ ZipVane 的主题基础包，统一管理色板、主题预设和主题切换状
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/fuyunpeng/ZipVaneTheme.git", from: "0.1.0")
+    .package(url: "https://github.com/Fyp111/ZipVaneTheme.git", from: "0.1.0")
 ]
 ```
 
