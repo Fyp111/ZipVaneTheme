@@ -1,5 +1,7 @@
 # ZipVaneTheme
 
+[![CI](https://github.com/Fyp111/ZipVaneTheme/actions/workflows/ci.yml/badge.svg)](https://github.com/Fyp111/ZipVaneTheme/actions/workflows/ci.yml)
+
 ZipVane 的主题基础包，统一管理色板、主题预设和主题切换状态。
 
 ## 定位（先看这里）
